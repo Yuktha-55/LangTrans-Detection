@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual Sentiment Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 Multilingual Sentiment Analyzer</h1>
+            <p>Detect language + sentiment of any text (20+ languages)</p>
+        </header>
+
+        <main>
+            <textarea id="inputText" placeholder="Type or paste text in any language here..." rows="6"></textarea>
+            
+            <button id="analyzeBtn">Analyze</button>
+
+            <div id="result" class="result hidden">
+                <div class="card">
+                    <div class="metric">
+                        <span class="label">Language</span>
+                        <span id="language" class="value">—</span>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Sentiment</span>
+                        <span id="sentiment" class="value">—</span>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Confidence</span>
+                        <span id="confidence" class="value">—</span>
+                    </div>
+                </div>
+                <div id="sentimentBadge" class="badge"></div>
+            </div>
+
+            <div id="error" class="error hidden"></div>
+        </main>
+
+        <footer>
+            <p>Powered by scikit-learn models</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
